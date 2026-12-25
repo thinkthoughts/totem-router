@@ -1,0 +1,147 @@
+{
+ "baselineCommit": "7bff03da29a65b46c5eefbcccb72b55fff4710d1",
+ "downloadCalls": [
+  {
+   "call": "AutoModelForCausalLM.from_pretrained",
+   "file": "serve/merge_adapter.py",
+   "forwardsUnknownKeywords": false,
+   "line": 27,
+   "revisionArgument": false,
+   "source": "a.base"
+  },
+  {
+   "call": "PeftModel.from_pretrained",
+   "file": "serve/merge_adapter.py",
+   "forwardsUnknownKeywords": false,
+   "line": 28,
+   "revisionArgument": false,
+   "source": "model"
+  },
+  {
+   "call": "hf_hub_download",
+   "file": "serve/serve_router.py",
+   "forwardsUnknownKeywords": false,
+   "line": 92,
+   "revisionArgument": false,
+   "source": "src"
+  },
+  {
+   "call": "AutoTokenizer.from_pretrained",
+   "file": "serve/serve_router.py",
+   "forwardsUnknownKeywords": false,
+   "line": 99,
+   "revisionArgument": false,
+   "source": "args.weights"
+  },
+  {
+   "call": "AutoModelForCausalLM.from_pretrained",
+   "file": "serve/serve_router.py",
+   "forwardsUnknownKeywords": false,
+   "line": 101,
+   "revisionArgument": false,
+   "source": "args.weights"
+  },
+  {
+   "call": "PeftModel.from_pretrained",
+   "file": "serve/serve_router.py",
+   "forwardsUnknownKeywords": false,
+   "line": 104,
+   "revisionArgument": false,
+   "source": "model"
+  },
+  {
+   "call": "hf_hub_download",
+   "file": "totem_router/router.py",
+   "forwardsUnknownKeywords": false,
+   "line": 59,
+   "revisionArgument": false,
+   "source": "adapter"
+  },
+  {
+   "call": "AutoTokenizer.from_pretrained",
+   "file": "totem_router/router.py",
+   "forwardsUnknownKeywords": false,
+   "line": 85,
+   "revisionArgument": false,
+   "source": "base"
+  },
+  {
+   "call": "AutoModelForCausalLM.from_pretrained",
+   "file": "totem_router/router.py",
+   "forwardsUnknownKeywords": false,
+   "line": 87,
+   "revisionArgument": false,
+   "source": "base"
+  },
+  {
+   "call": "PeftModel.from_pretrained",
+   "file": "totem_router/router.py",
+   "forwardsUnknownKeywords": false,
+   "line": 88,
+   "revisionArgument": false,
+   "source": "model"
+  },
+  {
+   "call": "AutoTokenizer.from_pretrained",
+   "file": "train/train.py",
+   "forwardsUnknownKeywords": false,
+   "line": 16,
+   "revisionArgument": false,
+   "source": "base"
+  },
+  {
+   "call": "AutoModelForCausalLM.from_pretrained",
+   "file": "train/train.py",
+   "forwardsUnknownKeywords": false,
+   "line": 17,
+   "revisionArgument": false,
+   "source": "base"
+  },
+  {
+   "call": "PeftModel.from_pretrained",
+   "file": "train/train.py",
+   "forwardsUnknownKeywords": false,
+   "line": 21,
+   "revisionArgument": false,
+   "source": "model"
+  }
+ ],
+ "evaluatorBehaviour": {
+  "completeReference": {
+   "flips": 0,
+   "matchesReference": "2/2"
+  },
+  "duplicateRowLastOneWins": {
+   "flips": 0,
+   "matchesReference": "2/2"
+  },
+  "oneReferenceRowMissing": {
+   "flips": 0,
+   "matchesReference": "1/1"
+  },
+  "referenceEmpty": {
+   "flips": 0,
+   "matchesReference": "0/0"
+  },
+  "reverseMateMissingFromGate": {
+   "flips": 0,
+   "matchesReference": "1/1"
+  },
+  "unknownReferenceRowAdded": {
+   "flips": 0,
+   "matchesReference": "2/2"
+  }
+ },
+ "schema": "rlt-tot-001a/source-inspection/1",
+ "summary": {
+  "adapterConfigRevision": null,
+  "callsPassingRevision": 0,
+  "downloadCalls": 13,
+  "evaluatorExitsNonzeroOnMismatch": false,
+  "filesUsingHashlib": [
+   "serve/merge_adapter.py"
+  ],
+  "publishedAdapterDigestInCode": false,
+  "publishedBaseRevisionInCode": false
+ }
+}

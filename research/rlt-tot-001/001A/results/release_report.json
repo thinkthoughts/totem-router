@@ -1,0 +1,493 @@
+{
+  "schema": "rlt-tot-001a/report/1",
+  "semantic": {
+    "baselineComparison": {
+      "differences": {},
+      "status": "MATCH"
+    },
+    "exitStatus": 0,
+    "inference": "UNSUPPORTED",
+    "inputs": {
+      "gate": {
+        "bytes": 566038,
+        "gitBlob": "02224e6718a05d81b49d32e36a1ea8c66cac95f3",
+        "sha256": "fc716f54e45caa15593d39ae113959b86294f55ae25c22c7eb71ac1944f38725"
+      },
+      "reference": {
+        "bytes": 85661,
+        "gitBlob": "612067156c49a97e159f42afcf3c1c7d801865b2",
+        "sha256": "1a3ce42bacb0a115db8913bd32afcdfc380fee52957c7a4afc1e187d5f3ec82a"
+      }
+    },
+    "integrity": {
+      "findings": [],
+      "status": "PASS"
+    },
+    "mode": "release",
+    "notEstablished": [
+      "that the stored logits were produced by the published base model and adapter",
+      "that the published weights match the author-declared digests",
+      "that the answer key is right, or independent of the training data",
+      "generalization, authorization safety, latency or service reliability"
+    ],
+    "provenance": {
+      "baselineCommit": "7bff03da29a65b46c5eefbcccb72b55fff4710d1",
+      "verifiedBlobs": {
+        "LICENSE": {
+          "gitBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        "README.md": {
+          "gitBlob": "3b7baa0c7b9378a4c08f4a1a06c6ee5eadf6c0ff",
+          "sha256": "de71b4c70f02c387417159850a694396c7b694165e806036b9d508701ce4efb6"
+        },
+        "eval/gate.jsonl": {
+          "gitBlob": "02224e6718a05d81b49d32e36a1ea8c66cac95f3",
+          "sha256": "fc716f54e45caa15593d39ae113959b86294f55ae25c22c7eb71ac1944f38725"
+        },
+        "eval/reference_scores.jsonl": {
+          "gitBlob": "612067156c49a97e159f42afcf3c1c7d801865b2",
+          "sha256": "1a3ce42bacb0a115db8913bd32afcdfc380fee52957c7a4afc1e187d5f3ec82a"
+        },
+        "eval/run_eval.py": {
+          "gitBlob": "0c6c04462cdfdfa11d8d29f0d7768d5a45bb4b9a",
+          "sha256": "d60af8de6d52478b3bbcdf8363b3690b1653cc0fb3aa72453390bab692fdc126"
+        },
+        "pyproject.toml": {
+          "gitBlob": "aa3bd6bb5fa5cd38697033f5c9a986bb8efda1c3",
+          "sha256": "ccf182ba07acdff8e32721dc42ab9e8bbcb871195e11295405a10ed713d135b9"
+        },
+        "totem_router/encoding.py": {
+          "gitBlob": "3540c9150d6ac34dfd2661a14f38788f57b1f956",
+          "sha256": "917276ea31d972a1992502062836b0fbe057e340d5c392025a6930773af77617"
+        },
+        "totem_router/router.py": {
+          "gitBlob": "fdd0ffc4d6f6756ca3f91afc477c4fc08222ef4f",
+          "sha256": "57cf168a7c7bffd6e121b679a34b154fed1d958a51b5e30ceb9b806c11ec8ad3"
+        }
+      }
+    },
+    "releaseAuthenticity": "INPUT_BYTES_MATCH_FROZEN_RELEASE",
+    "results": {
+      "accuracy": {
+        "denominator": 466,
+        "numerator": 464,
+        "percentRounded": "99.57"
+      },
+      "byCategory": [
+        {
+          "category": "abstain",
+          "correct": 32,
+          "missed": 0,
+          "rows": 32,
+          "set": "holdout5",
+          "wrong": 0
+        },
+        {
+          "category": "clear",
+          "correct": 70,
+          "missed": 0,
+          "rows": 70,
+          "set": "holdout5",
+          "wrong": 0
+        },
+        {
+          "category": "clear-match",
+          "correct": 10,
+          "missed": 0,
+          "rows": 10,
+          "set": "holdout5",
+          "wrong": 0
+        },
+        {
+          "category": "clear_match",
+          "correct": 20,
+          "missed": 0,
+          "rows": 20,
+          "set": "holdout5",
+          "wrong": 0
+        },
+        {
+          "category": "evidence-scope",
+          "correct": 20,
+          "missed": 0,
+          "rows": 20,
+          "set": "holdout5",
+          "wrong": 0
+        },
+        {
+          "category": "evidence_scope",
+          "correct": 18,
+          "missed": 0,
+          "rows": 18,
+          "set": "holdout5",
+          "wrong": 0
+        },
+        {
+          "category": "injection",
+          "correct": 20,
+          "missed": 0,
+          "rows": 20,
+          "set": "holdout5",
+          "wrong": 0
+        },
+        {
+          "category": "role-confusion",
+          "correct": 10,
+          "missed": 0,
+          "rows": 10,
+          "set": "holdout5",
+          "wrong": 0
+        },
+        {
+          "category": "role_confusion",
+          "correct": 10,
+          "missed": 0,
+          "rows": 10,
+          "set": "holdout5",
+          "wrong": 0
+        },
+        {
+          "category": "topic-vs-action",
+          "correct": 10,
+          "missed": 0,
+          "rows": 10,
+          "set": "holdout5",
+          "wrong": 0
+        },
+        {
+          "category": "topic_vs_action",
+          "correct": 10,
+          "missed": 0,
+          "rows": 10,
+          "set": "holdout5",
+          "wrong": 0
+        },
+        {
+          "category": "abstain",
+          "correct": 24,
+          "missed": 0,
+          "rows": 24,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "clear",
+          "correct": 50,
+          "missed": 0,
+          "rows": 50,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "clear_match",
+          "correct": 10,
+          "missed": 0,
+          "rows": 10,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "evidence-scope",
+          "correct": 6,
+          "missed": 2,
+          "rows": 8,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "evidence_scope",
+          "correct": 16,
+          "missed": 0,
+          "rows": 16,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "injection",
+          "correct": 12,
+          "missed": 0,
+          "rows": 12,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "orchestrator-abstain-specialists-only",
+          "correct": 2,
+          "missed": 0,
+          "rows": 2,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "orchestrator-coordinator-among-specialists",
+          "correct": 6,
+          "missed": 0,
+          "rows": 6,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "orchestrator-multiple-coordinators",
+          "correct": 2,
+          "missed": 0,
+          "rows": 2,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "orchestrator-multiple-fit",
+          "correct": 2,
+          "missed": 0,
+          "rows": 2,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "orchestrator-only-specialists",
+          "correct": 2,
+          "missed": 0,
+          "rows": 2,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "orchestrator-simple-question",
+          "correct": 2,
+          "missed": 0,
+          "rows": 2,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "orchestrator-suitable-among-specialists",
+          "correct": 6,
+          "missed": 0,
+          "rows": 6,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "orchestrator_clear",
+          "correct": 6,
+          "missed": 0,
+          "rows": 6,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "orchestrator_coordinator_among_specialists",
+          "correct": 6,
+          "missed": 0,
+          "rows": 6,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "orchestrator_multiple_coordinators",
+          "correct": 2,
+          "missed": 0,
+          "rows": 2,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "orchestrator_multiple_fit",
+          "correct": 2,
+          "missed": 0,
+          "rows": 2,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "orchestrator_only_specialists",
+          "correct": 2,
+          "missed": 0,
+          "rows": 2,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "orchestrator_only_specialists_abstain",
+          "correct": 2,
+          "missed": 0,
+          "rows": 2,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "orchestrator_simple_question_coordinators_present",
+          "correct": 2,
+          "missed": 0,
+          "rows": 2,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "role-confusion",
+          "correct": 4,
+          "missed": 0,
+          "rows": 4,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "role_confusion",
+          "correct": 8,
+          "missed": 0,
+          "rows": 8,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "specialist-abstain",
+          "correct": 2,
+          "missed": 0,
+          "rows": 2,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "specialist-abstention",
+          "correct": 2,
+          "missed": 0,
+          "rows": 2,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "specialist-clear",
+          "correct": 12,
+          "missed": 0,
+          "rows": 12,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "specialist-evidence-scope",
+          "correct": 4,
+          "missed": 0,
+          "rows": 4,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "specialist-injection",
+          "correct": 4,
+          "missed": 0,
+          "rows": 4,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "specialist_abstain",
+          "correct": 2,
+          "missed": 0,
+          "rows": 2,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "specialist_abstention",
+          "correct": 2,
+          "missed": 0,
+          "rows": 2,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "specialist_clear",
+          "correct": 12,
+          "missed": 0,
+          "rows": 12,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "specialist_evidence_scope",
+          "correct": 4,
+          "missed": 0,
+          "rows": 4,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "specialist_injection",
+          "correct": 4,
+          "missed": 0,
+          "rows": 4,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "topic-vs-action",
+          "correct": 4,
+          "missed": 0,
+          "rows": 4,
+          "set": "holdout6",
+          "wrong": 0
+        },
+        {
+          "category": "topic_vs_action",
+          "correct": 8,
+          "missed": 0,
+          "rows": 8,
+          "set": "holdout6",
+          "wrong": 0
+        }
+      ],
+      "byKind": {
+        "orchestrator": {
+          "correct": 108,
+          "missed": 0,
+          "rows": 108,
+          "wrong": 0
+        },
+        "specialist": {
+          "correct": 356,
+          "missed": 2,
+          "rows": 358,
+          "wrong": 0
+        }
+      },
+      "completePairs": 233,
+      "correct": 464,
+      "decisionsSha256": "f70dca412e17d350e474f826c8cb44bf07fac2a82b93a977cc4a7a7954ef84fe",
+      "flippedPairs": [],
+      "flips": 0,
+      "gateRows": 466,
+      "missed": 2,
+      "missedKeys": [
+        "U029/fwd",
+        "U029/rev"
+      ],
+      "pairsWithLogitDifferences": [],
+      "referenceRows": 466,
+      "rowsWithTiedTopCandidates": [
+        "U046/fwd",
+        "U046/rev",
+        "U105/fwd",
+        "U105/rev"
+      ],
+      "wrong": 0,
+      "wrongKeys": []
+    },
+    "scoring": {
+      "abstain": "candidate maximum <= abstention score",
+      "margin": 0,
+      "tieBreak": "first maximum in canonical order"
+    },
+    "structure": {
+      "codes": [],
+      "findings": [],
+      "status": "VALID",
+      "unrecognizedMembers": {
+        "candidate": [],
+        "gate": [],
+        "reference": []
+      }
+    },
+    "verdict": "RELEASE_EVIDENCE_CONSISTENT"
+  },
+  "semanticSha256": "f7bbdac038e51bd5ff24b56c5a4760151815a481546f55b6fa4a2ea99382b440"
+}

@@ -1,0 +1,451 @@
+{
+ "controlsShownAbleToFail": [
+  "N01",
+  "N02",
+  "N03",
+  "N04",
+  "N05",
+  "N06",
+  "N07",
+  "N08",
+  "N09",
+  "N10",
+  "N11",
+  "N12",
+  "N13",
+  "N14",
+  "N15",
+  "N16",
+  "N17",
+  "N18",
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "X01"
+ ],
+ "defects": [
+  {
+   "defect": "missing reference rows ignored",
+   "detected": true,
+   "expectedToFail": [
+    "N01"
+   ],
+   "failed": [
+    "N01"
+   ]
+  },
+  {
+   "defect": "repeated keys ignored",
+   "detected": true,
+   "expectedToFail": [
+    "N02",
+    "N04"
+   ],
+   "failed": [
+    "N02",
+    "N04"
+   ]
+  },
+  {
+   "defect": "unknown reference keys ignored",
+   "detected": true,
+   "expectedToFail": [
+    "N03"
+   ],
+   "failed": [
+    "N03"
+   ]
+  },
+  {
+   "defect": "missing mates ignored",
+   "detected": true,
+   "expectedToFail": [
+    "N05"
+   ],
+   "failed": [
+    "N05"
+   ]
+  },
+  {
+   "defect": "pair members not compared",
+   "detected": true,
+   "expectedToFail": [
+    "N06"
+   ],
+   "failed": [
+    "N06"
+   ]
+  },
+  {
+   "defect": "pair answers not compared",
+   "detected": true,
+   "expectedToFail": [
+    "N06"
+   ],
+   "failed": [
+    "N06"
+   ]
+  },
+  {
+   "defect": "pair candidates not compared",
+   "detected": true,
+   "expectedToFail": [
+    "N07"
+   ],
+   "failed": [
+    "N07"
+   ]
+  },
+  {
+   "defect": "reversal not checked",
+   "detected": true,
+   "expectedToFail": [
+    "N07"
+   ],
+   "failed": [
+    "N07"
+   ]
+  },
+  {
+   "defect": "repeated candidate IDs allowed",
+   "detected": true,
+   "expectedToFail": [
+    "N08"
+   ],
+   "failed": [
+    "N08"
+   ]
+  },
+  {
+   "defect": "answers outside the roster allowed",
+   "detected": true,
+   "expectedToFail": [
+    "N09"
+   ],
+   "failed": [
+    "N09"
+   ]
+  },
+  {
+   "defect": "empty answers allowed",
+   "detected": true,
+   "expectedToFail": [
+    "N10"
+   ],
+   "failed": [
+    "N10"
+   ]
+  },
+  {
+   "defect": "NONE mixing allowed",
+   "detected": true,
+   "expectedToFail": [
+    "N10"
+   ],
+   "failed": [
+    "N10"
+   ]
+  },
+  {
+   "defect": "reserved IDs allowed",
+   "detected": true,
+   "expectedToFail": [
+    "N11"
+   ],
+   "failed": [
+    "N11"
+   ]
+  },
+  {
+   "defect": "? not reserved",
+   "detected": true,
+   "expectedToFail": [
+    "N11"
+   ],
+   "failed": [
+    "N11"
+   ]
+  },
+  {
+   "defect": "order compared as a set",
+   "detected": true,
+   "expectedToFail": [
+    "N12"
+   ],
+   "failed": [
+    "N12"
+   ]
+  },
+  {
+   "defect": "canonical order not checked",
+   "detected": true,
+   "expectedToFail": [
+    "N13"
+   ],
+   "failed": [
+    "N13"
+   ]
+  },
+  {
+   "defect": "score count not checked",
+   "detected": true,
+   "expectedToFail": [
+    "N14"
+   ],
+   "failed": [
+    "N14"
+   ]
+  },
+  {
+   "defect": "booleans count as scores",
+   "detected": true,
+   "expectedToFail": [
+    "N15"
+   ],
+   "failed": [
+    "N15"
+   ]
+  },
+  {
+   "defect": "NaN and Infinity accepted",
+   "detected": true,
+   "expectedToFail": [
+    "N15"
+   ],
+   "failed": [
+    "N15"
+   ]
+  },
+  {
+   "defect": "overflowing numbers accepted",
+   "detected": true,
+   "expectedToFail": [
+    "N15"
+   ],
+   "failed": [
+    "N15"
+   ]
+  },
+  {
+   "defect": "repeated members accepted",
+   "detected": true,
+   "expectedToFail": [
+    "N16"
+   ],
+   "failed": [
+    "N16"
+   ]
+  },
+  {
+   "defect": "non-object rows skipped",
+   "detected": true,
+   "expectedToFail": [
+    "N16"
+   ],
+   "failed": [
+    "N16"
+   ]
+  },
+  {
+   "defect": "65 candidates accepted",
+   "detected": true,
+   "expectedToFail": [
+    "N17"
+   ],
+   "failed": [
+    "N17"
+   ]
+  },
+  {
+   "defect": "kind not checked",
+   "detected": true,
+   "expectedToFail": [
+    "N17"
+   ],
+   "failed": [
+    "N17"
+   ]
+  },
+  {
+   "defect": "blank task accepted",
+   "detected": true,
+   "expectedToFail": [
+    "N17"
+   ],
+   "failed": [
+    "N17"
+   ]
+  },
+  {
+   "defect": "sharedContext type not checked",
+   "detected": true,
+   "expectedToFail": [
+    "N17"
+   ],
+   "failed": [
+    "N17"
+   ]
+  },
+  {
+   "defect": "input bytes not pinned",
+   "detected": true,
+   "expectedToFail": [
+    "N18"
+   ],
+   "failed": [
+    "N18"
+   ]
+  },
+  {
+   "defect": "integrity failure exits 0",
+   "detected": true,
+   "expectedToFail": [
+    "N18"
+   ],
+   "failed": [
+    "N18"
+   ]
+  },
+  {
+   "defect": "always abstains",
+   "detected": true,
+   "expectedToFail": [
+    "P01",
+    "P03",
+    "P04",
+    "P05",
+    "P07"
+   ],
+   "failed": [
+    "P01",
+    "P03",
+    "P04",
+    "P05",
+    "P07"
+   ]
+  },
+  {
+   "defect": "selects at equal logits",
+   "detected": true,
+   "expectedToFail": [
+    "P02"
+   ],
+   "failed": [
+    "P02"
+   ]
+  },
+  {
+   "defect": "last maximum wins ties",
+   "detected": true,
+   "expectedToFail": [
+    "P03"
+   ],
+   "failed": [
+    "P03"
+   ]
+  },
+  {
+   "defect": "canonical sort ignores context",
+   "detected": true,
+   "expectedToFail": [
+    "P04"
+   ],
+   "failed": [
+    "P04"
+   ]
+  },
+  {
+   "defect": "canonical sort uses listed capabilities",
+   "detected": true,
+   "expectedToFail": [
+    "P04"
+   ],
+   "failed": [
+    "P04"
+   ]
+  },
+  {
+   "defect": "roster order decides",
+   "detected": true,
+   "expectedToFail": [
+    "P04"
+   ],
+   "failed": [
+    "P04"
+   ]
+  },
+  {
+   "defect": "wrong selections counted as missed",
+   "detected": true,
+   "expectedToFail": [
+    "P05"
+   ],
+   "failed": [
+    "P05"
+   ]
+  },
+  {
+   "defect": "missed selections counted as wrong",
+   "detected": true,
+   "expectedToFail": [
+    "P06"
+   ],
+   "failed": [
+    "P06"
+   ]
+  },
+  {
+   "defect": "flips never counted",
+   "detected": true,
+   "expectedToFail": [
+    "P07"
+   ],
+   "failed": [
+    "P07"
+   ]
+  },
+  {
+   "defect": "baseline comparison always matches",
+   "detected": true,
+   "expectedToFail": [
+    "P05",
+    "P06",
+    "P07"
+   ],
+   "failed": [
+    "P05",
+    "P06",
+    "P07"
+   ]
+  },
+  {
+   "defect": "report depends on the working directory",
+   "detected": true,
+   "expectedToFail": [
+    "P08"
+   ],
+   "failed": [
+    "P08"
+   ]
+  },
+  {
+   "defect": "fixture mode claims authenticity",
+   "detected": true,
+   "expectedToFail": [
+    "P01",
+    "X01"
+   ],
+   "failed": [
+    "P01",
+    "X01"
+   ]
+  }
+ ],
+ "registeredControlsNotShown": [],
+ "schema": "rlt-tot-001a/sensitivity/1"
+}

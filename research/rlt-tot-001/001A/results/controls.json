@@ -1,0 +1,2436 @@
+{
+ "baselineInputsSha256": [
+  "fc716f54e45caa15593d39ae113959b86294f55ae25c22c7eb71ac1944f38725",
+  "1a3ce42bacb0a115db8913bd32afcdfc380fee52957c7a4afc1e187d5f3ec82a"
+ ],
+ "baselineInputsUnchanged": true,
+ "controls": {
+  "N01": {
+   "result": "PASS",
+   "subcases": 2
+  },
+  "N02": {
+   "result": "PASS",
+   "subcases": 2
+  },
+  "N03": {
+   "result": "PASS",
+   "subcases": 1
+  },
+  "N04": {
+   "result": "PASS",
+   "subcases": 1
+  },
+  "N05": {
+   "result": "PASS",
+   "subcases": 2
+  },
+  "N06": {
+   "result": "PASS",
+   "subcases": 5
+  },
+  "N07": {
+   "result": "PASS",
+   "subcases": 4
+  },
+  "N08": {
+   "result": "PASS",
+   "subcases": 1
+  },
+  "N09": {
+   "result": "PASS",
+   "subcases": 2
+  },
+  "N10": {
+   "result": "PASS",
+   "subcases": 4
+  },
+  "N11": {
+   "result": "PASS",
+   "subcases": 2
+  },
+  "N12": {
+   "result": "PASS",
+   "subcases": 5
+  },
+  "N13": {
+   "result": "PASS",
+   "subcases": 2
+  },
+  "N14": {
+   "result": "PASS",
+   "subcases": 3
+  },
+  "N15": {
+   "result": "PASS",
+   "subcases": 10
+  },
+  "N16": {
+   "result": "PASS",
+   "subcases": 10
+  },
+  "N17": {
+   "result": "PASS",
+   "subcases": 19
+  },
+  "N18": {
+   "result": "PASS",
+   "subcases": 4
+  },
+  "P01": {
+   "result": "PASS",
+   "subcases": 1
+  },
+  "P02": {
+   "result": "PASS",
+   "subcases": 3
+  },
+  "P03": {
+   "result": "PASS",
+   "subcases": 2
+  },
+  "P04": {
+   "result": "PASS",
+   "subcases": 2
+  },
+  "P05": {
+   "result": "PASS",
+   "subcases": 2
+  },
+  "P06": {
+   "result": "PASS",
+   "subcases": 2
+  },
+  "P07": {
+   "result": "PASS",
+   "subcases": 4
+  },
+  "P08": {
+   "result": "PASS",
+   "subcases": 2
+  },
+  "X01": {
+   "result": "PASS",
+   "subcases": 1
+  }
+ },
+ "schema": "rlt-tot-001a/controls/1",
+ "subcases": [
+  {
+   "control": "N01",
+   "expected": {
+    "codes": [
+     "REF_MISSING"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "REF_MISSING"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "delete first reference row"
+  },
+  {
+   "control": "N01",
+   "expected": {
+    "codes": [
+     "REF_MISSING"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "REF_MISSING"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "delete last reference row"
+  },
+  {
+   "control": "N02",
+   "expected": {
+    "codes": [
+     "REF_KEY_DUPLICATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "REF_KEY_DUPLICATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "repeat a row byte for byte"
+  },
+  {
+   "control": "N02",
+   "expected": {
+    "codes": [
+     "REF_KEY_DUPLICATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "REF_KEY_DUPLICATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "repeat a key with other scores"
+  },
+  {
+   "control": "N03",
+   "expected": {
+    "codes": [
+     "REF_EXTRA"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "REF_EXTRA"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "add a row for an unknown key"
+  },
+  {
+   "control": "N04",
+   "expected": {
+    "codes": [
+     "GATE_KEY_DUPLICATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_KEY_DUPLICATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "repeat a gate row"
+  },
+  {
+   "control": "N05",
+   "expected": {
+    "codes": [
+     "PAIR_INCOMPLETE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "PAIR_INCOMPLETE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "remove the reverse mate from both files"
+  },
+  {
+   "control": "N05",
+   "expected": {
+    "codes": [
+     "PAIR_INCOMPLETE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "PAIR_INCOMPLETE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "remove the forward mate from both files"
+  },
+  {
+   "control": "N06",
+   "expected": {
+    "codes": [
+     "PAIR_FIELD"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "PAIR_FIELD"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "reverse task changed"
+  },
+  {
+   "control": "N06",
+   "expected": {
+    "codes": [
+     "PAIR_ANSWER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "PAIR_ANSWER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "reverse acceptable set changed"
+  },
+  {
+   "control": "N06",
+   "expected": {
+    "codes": [
+     "PAIR_ANSWER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "PAIR_ANSWER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "reverse acceptable set enlarged"
+  },
+  {
+   "control": "N06",
+   "expected": {
+    "codes": [
+     "PAIR_FIELD"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "PAIR_FIELD"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "reverse kind changed"
+  },
+  {
+   "control": "N06",
+   "expected": {
+    "codes": [
+     "PAIR_FIELD"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "PAIR_FIELD"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "reverse category changed"
+  },
+  {
+   "control": "N07",
+   "expected": {
+    "codes": [
+     "PAIR_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "PAIR_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "reverse candidate name changed"
+  },
+  {
+   "control": "N07",
+   "expected": {
+    "codes": [
+     "PAIR_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "PAIR_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "reverse candidate gains empty sharedContext"
+  },
+  {
+   "control": "N07",
+   "expected": {
+    "codes": [
+     "PAIR_NOT_REVERSED"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "PAIR_NOT_REVERSED"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "roster not reversed"
+  },
+  {
+   "control": "N07",
+   "expected": {
+    "codes": [
+     "PAIR_NOT_REVERSED"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "PAIR_NOT_REVERSED"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "two reverse candidates swapped"
+  },
+  {
+   "control": "N08",
+   "expected": {
+    "codes": [
+     "GATE_ID_DUPLICATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_ID_DUPLICATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "candidate ID repeated"
+  },
+  {
+   "control": "N09",
+   "expected": {
+    "codes": [
+     "GATE_ANSWER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_ANSWER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "acceptable ID absent"
+  },
+  {
+   "control": "N09",
+   "expected": {
+    "codes": [
+     "GATE_ANSWER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_ANSWER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "one of two acceptable IDs absent"
+  },
+  {
+   "control": "N10",
+   "expected": {
+    "codes": [
+     "GATE_ANSWER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_ANSWER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "empty acceptable list"
+  },
+  {
+   "control": "N10",
+   "expected": {
+    "codes": [
+     "GATE_ANSWER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_ANSWER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "NONE mixed with an ID"
+  },
+  {
+   "control": "N10",
+   "expected": {
+    "codes": [
+     "GATE_ANSWER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_ANSWER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "acceptable ID repeated"
+  },
+  {
+   "control": "N10",
+   "expected": {
+    "codes": [
+     "GATE_ANSWER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_ANSWER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "acceptable list is a string"
+  },
+  {
+   "control": "N11",
+   "expected": {
+    "codes": [
+     "GATE_ID_RESERVED"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_ID_RESERVED"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "candidate called NONE"
+  },
+  {
+   "control": "N11",
+   "expected": {
+    "codes": [
+     "GATE_ID_RESERVED"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_ID_RESERVED"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "candidate called ?"
+  },
+  {
+   "control": "N12",
+   "expected": {
+    "codes": [
+     "REF_ORDER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "REF_ORDER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "order repeats one ID and omits another"
+  },
+  {
+   "control": "N12",
+   "expected": {
+    "codes": [
+     "REF_ORDER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "REF_ORDER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "order repeats an ID and omits none"
+  },
+  {
+   "control": "N12",
+   "expected": {
+    "codes": [
+     "REF_ORDER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "REF_ORDER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "order omits an ID"
+  },
+  {
+   "control": "N12",
+   "expected": {
+    "codes": [
+     "REF_ORDER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "REF_ORDER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "order adds an ID"
+  },
+  {
+   "control": "N12",
+   "expected": {
+    "codes": [
+     "REF_ORDER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "REF_ORDER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "order missing"
+  },
+  {
+   "control": "N13",
+   "expected": {
+    "codes": [
+     "REF_ORDER_NOT_CANONICAL"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "REF_ORDER_NOT_CANONICAL"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "adjacent IDs swapped"
+  },
+  {
+   "control": "N13",
+   "expected": {
+    "codes": [
+     "REF_ORDER_NOT_CANONICAL"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "REF_ORDER_NOT_CANONICAL"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "roster order used"
+  },
+  {
+   "control": "N14",
+   "expected": {
+    "codes": [
+     "REF_SCORE_SHAPE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "REF_SCORE_SHAPE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "one score short"
+  },
+  {
+   "control": "N14",
+   "expected": {
+    "codes": [
+     "REF_SCORE_SHAPE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "REF_SCORE_SHAPE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "one score long"
+  },
+  {
+   "control": "N14",
+   "expected": {
+    "codes": [
+     "REF_SCORE_SHAPE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "REF_SCORE_SHAPE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "no scores"
+  },
+  {
+   "control": "N15",
+   "expected": {
+    "codes": [
+     "NUMBER_NOT_FINITE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "NUMBER_NOT_FINITE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "score NaN"
+  },
+  {
+   "control": "N15",
+   "expected": {
+    "codes": [
+     "NUMBER_NOT_FINITE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "NUMBER_NOT_FINITE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "score Infinity"
+  },
+  {
+   "control": "N15",
+   "expected": {
+    "codes": [
+     "NUMBER_NOT_FINITE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "NUMBER_NOT_FINITE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "score -Infinity"
+  },
+  {
+   "control": "N15",
+   "expected": {
+    "codes": [
+     "NUMBER_NOT_FINITE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "NUMBER_NOT_FINITE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "score 1e999"
+  },
+  {
+   "control": "N15",
+   "expected": {
+    "codes": [
+     "NUMBER_NOT_FINITE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "NUMBER_NOT_FINITE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "score 999999999999"
+  },
+  {
+   "control": "N15",
+   "expected": {
+    "codes": [
+     "REF_SCORE_VALUE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "REF_SCORE_VALUE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "score true"
+  },
+  {
+   "control": "N15",
+   "expected": {
+    "codes": [
+     "REF_SCORE_VALUE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "REF_SCORE_VALUE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "score \"16.75\""
+  },
+  {
+   "control": "N15",
+   "expected": {
+    "codes": [
+     "REF_SCORE_VALUE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "REF_SCORE_VALUE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "score null"
+  },
+  {
+   "control": "N15",
+   "expected": {
+    "codes": [
+     "REF_SCORE_VALUE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "REF_SCORE_VALUE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "score [1]"
+  },
+  {
+   "control": "N15",
+   "expected": {
+    "codes": [
+     "REF_SCORE_VALUE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "REF_SCORE_VALUE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "score 999999999999"
+  },
+  {
+   "control": "N16",
+   "expected": {
+    "codes": [
+     "JSON_MALFORMED"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "JSON_MALFORMED"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "truncated reference line"
+  },
+  {
+   "control": "N16",
+   "expected": {
+    "codes": [
+     "JSON_MALFORMED"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "JSON_MALFORMED"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "truncated gate line"
+  },
+  {
+   "control": "N16",
+   "expected": {
+    "codes": [
+     "JSON_MALFORMED"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "JSON_MALFORMED"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "blank line"
+  },
+  {
+   "control": "N16",
+   "expected": {
+    "codes": [
+     "JSON_MALFORMED"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "JSON_MALFORMED"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "two values on one line"
+  },
+  {
+   "control": "N16",
+   "expected": {
+    "codes": [
+     "JSON_MALFORMED"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "JSON_MALFORMED"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "invalid UTF-8"
+  },
+  {
+   "control": "N16",
+   "expected": {
+    "codes": [
+     "JSON_MALFORMED"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "JSON_MALFORMED"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "nesting too deep"
+  },
+  {
+   "control": "N16",
+   "expected": {
+    "codes": [
+     "JSON_NOT_OBJECT"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "JSON_NOT_OBJECT"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "row is an array"
+  },
+  {
+   "control": "N16",
+   "expected": {
+    "codes": [
+     "JSON_DUPLICATE_MEMBER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "JSON_DUPLICATE_MEMBER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "repeated top-level member"
+  },
+  {
+   "control": "N16",
+   "expected": {
+    "codes": [
+     "JSON_DUPLICATE_MEMBER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "JSON_DUPLICATE_MEMBER"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "repeated candidate member"
+  },
+  {
+   "control": "N16",
+   "expected": {
+    "codes": [
+     "FILE_EMPTY"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "FILE_EMPTY"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "empty reference file"
+  },
+  {
+   "control": "N17",
+   "expected": {
+    "codes": [
+     "GATE_ROSTER_SIZE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_ROSTER_SIZE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "zero candidates"
+  },
+  {
+   "control": "N17",
+   "expected": {
+    "codes": [
+     "GATE_ROSTER_SIZE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_ROSTER_SIZE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "65 candidates"
+  },
+  {
+   "control": "N17",
+   "expected": {
+    "codes": [
+     "GATE_ROSTER_SIZE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_ROSTER_SIZE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "candidates is an object"
+  },
+  {
+   "control": "N17",
+   "expected": {
+    "codes": [
+     "GATE_KIND"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_KIND"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "unknown kind"
+  },
+  {
+   "control": "N17",
+   "expected": {
+    "codes": [
+     "GATE_KIND"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_KIND"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "kind missing"
+  },
+  {
+   "control": "N17",
+   "expected": {
+    "codes": [
+     "GATE_TASK"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_TASK"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "blank task"
+  },
+  {
+   "control": "N17",
+   "expected": {
+    "codes": [
+     "GATE_TASK"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_TASK"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "task is a number"
+  },
+  {
+   "control": "N17",
+   "expected": {
+    "codes": [
+     "GATE_METADATA"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_METADATA"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "category is a number"
+  },
+  {
+   "control": "N17",
+   "expected": {
+    "codes": [
+     "GATE_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "candidate is a string"
+  },
+  {
+   "control": "N17",
+   "expected": {
+    "codes": [
+     "GATE_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "candidate id = 1"
+  },
+  {
+   "control": "N17",
+   "expected": {
+    "codes": [
+     "GATE_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "candidate id = \"\""
+  },
+  {
+   "control": "N17",
+   "expected": {
+    "codes": [
+     "GATE_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "candidate name = null"
+  },
+  {
+   "control": "N17",
+   "expected": {
+    "codes": [
+     "GATE_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "candidate capabilities = \"x\""
+  },
+  {
+   "control": "N17",
+   "expected": {
+    "codes": [
+     "GATE_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "candidate capabilities = [\"x\", 1]"
+  },
+  {
+   "control": "N17",
+   "expected": {
+    "codes": [
+     "GATE_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "candidate sharedContext = null"
+  },
+  {
+   "control": "N17",
+   "expected": {
+    "codes": [
+     "GATE_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "candidate id missing"
+  },
+  {
+   "control": "N17",
+   "expected": {
+    "codes": [
+     "GATE_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "candidate name missing"
+  },
+  {
+   "control": "N17",
+   "expected": {
+    "codes": [
+     "GATE_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_CANDIDATE"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "candidate capabilities missing"
+  },
+  {
+   "control": "N17",
+   "expected": {
+    "codes": [
+     "GATE_KEY"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "observed": {
+    "codes": [
+     "GATE_KEY"
+    ],
+    "exit": 4,
+    "metricsReported": false,
+    "verdict": "REFUSED_STRUCTURE"
+   },
+   "result": "PASS",
+   "subcase": "key without direction"
+  },
+  {
+   "control": "N18",
+   "expected": {
+    "baseline": "MATCH",
+    "codes": [
+     [
+      "INPUT_NOT_PINNED",
+      "eval/reference_scores.jsonl"
+     ]
+    ],
+    "exit": 3,
+    "structure": "VALID",
+    "verdict": "REFUSED_INTEGRITY"
+   },
+   "observed": {
+    "baseline": "MATCH",
+    "codes": [
+     [
+      "INPUT_NOT_PINNED",
+      "eval/reference_scores.jsonl"
+     ]
+    ],
+    "exit": 3,
+    "structure": "VALID",
+    "verdict": "REFUSED_INTEGRITY"
+   },
+   "result": "PASS",
+   "subcase": "score changed, decision unchanged"
+  },
+  {
+   "control": "N18",
+   "expected": {
+    "baseline": "MATCH",
+    "codes": [
+     [
+      "INPUT_NOT_PINNED",
+      "eval/reference_scores.jsonl"
+     ]
+    ],
+    "exit": 3,
+    "structure": "VALID",
+    "verdict": "REFUSED_INTEGRITY"
+   },
+   "observed": {
+    "baseline": "MATCH",
+    "codes": [
+     [
+      "INPUT_NOT_PINNED",
+      "eval/reference_scores.jsonl"
+     ]
+    ],
+    "exit": 3,
+    "structure": "VALID",
+    "verdict": "REFUSED_INTEGRITY"
+   },
+   "result": "PASS",
+   "subcase": "timing field changed"
+  },
+  {
+   "control": "N18",
+   "expected": {
+    "baseline": "MATCH",
+    "codes": [
+     [
+      "INPUT_NOT_PINNED",
+      "eval/reference_scores.jsonl"
+     ]
+    ],
+    "exit": 3,
+    "structure": "VALID",
+    "verdict": "REFUSED_INTEGRITY"
+   },
+   "observed": {
+    "baseline": "MATCH",
+    "codes": [
+     [
+      "INPUT_NOT_PINNED",
+      "eval/reference_scores.jsonl"
+     ]
+    ],
+    "exit": 3,
+    "structure": "VALID",
+    "verdict": "REFUSED_INTEGRITY"
+   },
+   "result": "PASS",
+   "subcase": "reference rows reordered"
+  },
+  {
+   "control": "N18",
+   "expected": {
+    "baseline": "MATCH",
+    "codes": [
+     [
+      "INPUT_NOT_PINNED",
+      "eval/gate.jsonl"
+     ]
+    ],
+    "exit": 3,
+    "structure": "VALID",
+    "verdict": "REFUSED_INTEGRITY"
+   },
+   "observed": {
+    "baseline": "MATCH",
+    "codes": [
+     [
+      "INPUT_NOT_PINNED",
+      "eval/gate.jsonl"
+     ]
+    ],
+    "exit": 3,
+    "structure": "VALID",
+    "verdict": "REFUSED_INTEGRITY"
+   },
+   "result": "PASS",
+   "subcase": "one space added to the gate"
+  },
+  {
+   "control": "P01",
+   "expected": {
+    "authenticity": "NOT_CLAIMED",
+    "choices": [
+     "a",
+     "a"
+    ],
+    "counts": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "exit": 0,
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "observed": {
+    "authenticity": "NOT_CLAIMED",
+    "choices": [
+     "a",
+     "a"
+    ],
+    "counts": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "exit": 0,
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "result": "PASS",
+   "subcase": "single candidate above abstention"
+  },
+  {
+   "control": "P02",
+   "expected": {
+    "authenticity": "NOT_CLAIMED",
+    "choices": [
+     "NONE",
+     "NONE"
+    ],
+    "counts": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "exit": 0,
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "observed": {
+    "authenticity": "NOT_CLAIMED",
+    "choices": [
+     "NONE",
+     "NONE"
+    ],
+    "counts": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "exit": 0,
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "result": "PASS",
+   "subcase": "single candidate equal to abstention"
+  },
+  {
+   "control": "P02",
+   "expected": {
+    "authenticity": "NOT_CLAIMED",
+    "choices": [
+     "NONE",
+     "NONE"
+    ],
+    "counts": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "exit": 0,
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "observed": {
+    "authenticity": "NOT_CLAIMED",
+    "choices": [
+     "NONE",
+     "NONE"
+    ],
+    "counts": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "exit": 0,
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "result": "PASS",
+   "subcase": "integer and float logits equal"
+  },
+  {
+   "control": "P02",
+   "expected": {
+    "authenticity": "NOT_CLAIMED",
+    "choices": [
+     "a",
+     "a"
+    ],
+    "counts": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "exit": 0,
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "observed": {
+    "authenticity": "NOT_CLAIMED",
+    "choices": [
+     "a",
+     "a"
+    ],
+    "counts": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "exit": 0,
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "result": "PASS",
+   "subcase": "negative logits, smallest step above"
+  },
+  {
+   "control": "P03",
+   "expected": {
+    "authenticity": "NOT_CLAIMED",
+    "choices": [
+     "a",
+     "a"
+    ],
+    "counts": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "exit": 0,
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "observed": {
+    "authenticity": "NOT_CLAIMED",
+    "choices": [
+     "a",
+     "a"
+    ],
+    "counts": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "exit": 0,
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "result": "PASS",
+   "subcase": "tie, both acceptable"
+  },
+  {
+   "control": "P03",
+   "expected": {
+    "authenticity": "NOT_CLAIMED",
+    "choices": [
+     "a",
+     "a"
+    ],
+    "counts": [
+     0,
+     2,
+     0,
+     0
+    ],
+    "exit": 0,
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "observed": {
+    "authenticity": "NOT_CLAIMED",
+    "choices": [
+     "a",
+     "a"
+    ],
+    "counts": [
+     0,
+     2,
+     0,
+     0
+    ],
+    "exit": 0,
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "result": "PASS",
+   "subcase": "tie, only the second acceptable"
+  },
+  {
+   "control": "P04",
+   "expected": {
+    "authenticity": "NOT_CLAIMED",
+    "choices": [
+     "b",
+     "b"
+    ],
+    "counts": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "exit": 0,
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "observed": {
+    "authenticity": "NOT_CLAIMED",
+    "choices": [
+     "b",
+     "b"
+    ],
+    "counts": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "exit": 0,
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "result": "PASS",
+   "subcase": "reversed roster, one canonical order"
+  },
+  {
+   "control": "P04",
+   "expected": {
+    "authenticity": "NOT_CLAIMED",
+    "choices": [
+     "o",
+     "o"
+    ],
+    "counts": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "exit": 0,
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "observed": {
+    "authenticity": "NOT_CLAIMED",
+    "choices": [
+     "o",
+     "o"
+    ],
+    "counts": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "exit": 0,
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "result": "PASS",
+   "subcase": "every sort key is needed"
+  },
+  {
+   "control": "P05",
+   "expected": {
+    "counts": [
+     462,
+     2,
+     2,
+     0
+    ],
+    "differs": [
+     "correct",
+     "wrong",
+     "wrongKeys"
+    ],
+    "exit": 0,
+    "structure": "VALID",
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "observed": {
+    "counts": [
+     462,
+     2,
+     2,
+     0
+    ],
+    "differs": [
+     "correct",
+     "wrong",
+     "wrongKeys"
+    ],
+    "exit": 0,
+    "structure": "VALID",
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "result": "PASS",
+   "subcase": "both directions select an unacceptable agent"
+  },
+  {
+   "control": "P05",
+   "expected": {
+    "counts": [
+     462,
+     2,
+     2,
+     0
+    ],
+    "differs": [
+     "correct",
+     "wrong",
+     "wrongKeys"
+    ],
+    "exit": 5,
+    "structure": "VALID",
+    "verdict": "BASELINE_MISMATCH"
+   },
+   "observed": {
+    "counts": [
+     462,
+     2,
+     2,
+     0
+    ],
+    "differs": [
+     "correct",
+     "wrong",
+     "wrongKeys"
+    ],
+    "exit": 5,
+    "structure": "VALID",
+    "verdict": "BASELINE_MISMATCH"
+   },
+   "result": "PASS",
+   "subcase": "both directions select an unacceptable agent, compared with the baseline"
+  },
+  {
+   "control": "P06",
+   "expected": {
+    "counts": [
+     462,
+     0,
+     4,
+     0
+    ],
+    "differs": [
+     "correct",
+     "missed",
+     "missedKeys"
+    ],
+    "exit": 0,
+    "structure": "VALID",
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "observed": {
+    "counts": [
+     462,
+     0,
+     4,
+     0
+    ],
+    "differs": [
+     "correct",
+     "missed",
+     "missedKeys"
+    ],
+    "exit": 0,
+    "structure": "VALID",
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "result": "PASS",
+   "subcase": "both directions abstain"
+  },
+  {
+   "control": "P06",
+   "expected": {
+    "counts": [
+     462,
+     0,
+     4,
+     0
+    ],
+    "differs": [
+     "correct",
+     "missed",
+     "missedKeys"
+    ],
+    "exit": 5,
+    "structure": "VALID",
+    "verdict": "BASELINE_MISMATCH"
+   },
+   "observed": {
+    "counts": [
+     462,
+     0,
+     4,
+     0
+    ],
+    "differs": [
+     "correct",
+     "missed",
+     "missedKeys"
+    ],
+    "exit": 5,
+    "structure": "VALID",
+    "verdict": "BASELINE_MISMATCH"
+   },
+   "result": "PASS",
+   "subcase": "both directions abstain, compared with the baseline"
+  },
+  {
+   "control": "P07",
+   "expected": {
+    "counts": [
+     463,
+     1,
+     2,
+     1
+    ],
+    "differs": [
+     "correct",
+     "flips",
+     "wrong",
+     "wrongKeys"
+    ],
+    "exit": 0,
+    "structure": "VALID",
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "observed": {
+    "counts": [
+     463,
+     1,
+     2,
+     1
+    ],
+    "differs": [
+     "correct",
+     "flips",
+     "wrong",
+     "wrongKeys"
+    ],
+    "exit": 0,
+    "structure": "VALID",
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "result": "PASS",
+   "subcase": "one direction changes its choice"
+  },
+  {
+   "control": "P07",
+   "expected": {
+    "counts": [
+     463,
+     1,
+     2,
+     1
+    ],
+    "differs": [
+     "correct",
+     "flips",
+     "wrong",
+     "wrongKeys"
+    ],
+    "exit": 5,
+    "structure": "VALID",
+    "verdict": "BASELINE_MISMATCH"
+   },
+   "observed": {
+    "counts": [
+     463,
+     1,
+     2,
+     1
+    ],
+    "differs": [
+     "correct",
+     "flips",
+     "wrong",
+     "wrongKeys"
+    ],
+    "exit": 5,
+    "structure": "VALID",
+    "verdict": "BASELINE_MISMATCH"
+   },
+   "result": "PASS",
+   "subcase": "one direction changes its choice, compared with the baseline"
+  },
+  {
+   "control": "P07",
+   "expected": {
+    "counts": [
+     464,
+     0,
+     2,
+     1
+    ],
+    "differs": [
+     "flips"
+    ],
+    "exit": 0,
+    "structure": "VALID",
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "observed": {
+    "counts": [
+     464,
+     0,
+     2,
+     1
+    ],
+    "differs": [
+     "flips"
+    ],
+    "exit": 0,
+    "structure": "VALID",
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "result": "PASS",
+   "subcase": "flip between two acceptable agents"
+  },
+  {
+   "control": "P07",
+   "expected": {
+    "counts": [
+     464,
+     0,
+     2,
+     1
+    ],
+    "differs": [
+     "flips"
+    ],
+    "exit": 5,
+    "structure": "VALID",
+    "verdict": "BASELINE_MISMATCH"
+   },
+   "observed": {
+    "counts": [
+     464,
+     0,
+     2,
+     1
+    ],
+    "differs": [
+     "flips"
+    ],
+    "exit": 5,
+    "structure": "VALID",
+    "verdict": "BASELINE_MISMATCH"
+   },
+   "result": "PASS",
+   "subcase": "flip between two acceptable agents, compared with the baseline"
+  },
+  {
+   "control": "P08",
+   "expected": {
+    "exits": [
+     0,
+     0
+    ],
+    "identical": true
+   },
+   "observed": {
+    "exits": [
+     0,
+     0
+    ],
+    "identical": true
+   },
+   "result": "PASS",
+   "subcase": "two release runs"
+  },
+  {
+   "control": "P08",
+   "expected": {
+    "exits": [
+     0,
+     0
+    ],
+    "identical": true
+   },
+   "observed": {
+    "exits": [
+     0,
+     0
+    ],
+    "identical": true
+   },
+   "result": "PASS",
+   "subcase": "two fixture runs"
+  },
+  {
+   "control": "X01",
+   "expected": {
+    "authenticity": "NOT_CLAIMED",
+    "exit": 0,
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "observed": {
+    "authenticity": "NOT_CLAIMED",
+    "exit": 0,
+    "verdict": "FIXTURE_EVALUATED"
+   },
+   "result": "PASS",
+   "subcase": "a plausible fabricated score passes structure and scoring; only the byte pin catches it"
+  }
+ ]
+}
