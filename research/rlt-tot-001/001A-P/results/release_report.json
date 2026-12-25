@@ -1,0 +1,28 @@
+{
+ "mode": "release",
+ "status": "PASS: released reference scores give the expected counts",
+ "releasedBytes": "match",
+ "structure": "valid",
+ "sha256": {
+  "gate": "fc716f54e45caa15593d39ae113959b86294f55ae25c22c7eb71ac1944f38725",
+  "reference": "1a3ce42bacb0a115db8913bd32afcdfc380fee52957c7a4afc1e187d5f3ec82a"
+ },
+ "results": {
+  "rows": 466,
+  "pairs": 233,
+  "distinctInputs": 233,
+  "correct": 464,
+  "wrong": 0,
+  "missed": 2,
+  "flips": 0,
+  "pairsWithDifferentScores": 0,
+  "wrongKeys": [],
+  "missedKeys": [
+   "U029/fwd",
+   "U029/rev"
+  ]
+ },
+ "matchesExpectedCounts": true,
+ "problemCounts": {},
+ "problems": []
+}

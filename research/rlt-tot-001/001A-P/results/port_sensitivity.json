@@ -1,0 +1,478 @@
+{
+ "defects": [
+  {
+   "defect": "byte pin ignored",
+   "detected": true,
+   "expected": "Release",
+   "failedTests": [
+    "Release.test_changed_release_files_are_refused_even_when_valid",
+    "Release.test_command_line"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "integrity failure exits 0",
+   "detected": true,
+   "expected": "Release",
+   "failedTests": [
+    "Release.test_changed_release_files_are_refused_even_when_valid",
+    "Release.test_command_line"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "unexpected counts pass",
+   "detected": true,
+   "expected": "Release",
+   "failedTests": [
+    "Release.test_unexpected_counts_fail"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "fixture reported as release",
+   "detected": true,
+   "expected": "Release",
+   "failedTests": [
+    "Release.test_command_line"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "fixture claims released bytes",
+   "detected": true,
+   "expected": "Release",
+   "failedTests": [
+    "Release.test_changed_release_files_are_refused_even_when_valid"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "release needs the working directory",
+   "detected": true,
+   "expected": "Release",
+   "failedTests": [
+    "Release.test_command_line"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "imports torch",
+   "detected": true,
+   "expected": "Release",
+   "failedTests": [
+    "Release.test_command_line"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "counts printed for refused evidence",
+   "detected": true,
+   "expected": "InvalidEvidence|Release",
+   "failedTests": [
+    "InvalidEvidence.test_coverage",
+    "InvalidEvidence.test_gate_fields",
+    "InvalidEvidence.test_json",
+    "InvalidEvidence.test_pairs",
+    "InvalidEvidence.test_reference_fields",
+    "Release.test_changed_release_files_are_refused_even_when_valid",
+    "Release.test_command_line"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "repeated members accepted",
+   "detected": true,
+   "expected": "test_json",
+   "failedTests": [
+    "InvalidEvidence.test_json"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "NaN and overflow accepted",
+   "detected": true,
+   "expected": "test_json",
+   "failedTests": [
+    "InvalidEvidence.test_json"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "deep nesting accepted",
+   "detected": true,
+   "expected": "test_json",
+   "failedTests": [
+    "InvalidEvidence.test_json"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "bad UTF-8 replaced",
+   "detected": true,
+   "expected": "test_json",
+   "failedTests": [
+    "InvalidEvidence.test_json"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "blank lines skipped",
+   "detected": true,
+   "expected": "test_json",
+   "failedTests": [
+    "InvalidEvidence.test_json"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "empty files accepted",
+   "detected": true,
+   "expected": "test_json",
+   "failedTests": [
+    "InvalidEvidence.test_json"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "repeated keys accepted",
+   "detected": true,
+   "expected": "test_coverage",
+   "failedTests": [
+    "InvalidEvidence.test_coverage"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "missing scores accepted",
+   "detected": true,
+   "expected": "test_coverage",
+   "failedTests": [
+    "InvalidEvidence.test_coverage"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "extra scores accepted",
+   "detected": true,
+   "expected": "test_coverage",
+   "failedTests": [
+    "InvalidEvidence.test_coverage"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "incomplete pairs accepted",
+   "detected": true,
+   "expected": "test_coverage",
+   "failedTests": [
+    "InvalidEvidence.test_coverage"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "kind unchecked",
+   "detected": true,
+   "expected": "test_gate_fields",
+   "failedTests": [
+    "InvalidEvidence.test_gate_fields"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "blank task accepted",
+   "detected": true,
+   "expected": "test_gate_fields",
+   "failedTests": [
+    "InvalidEvidence.test_gate_fields"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "65 candidates accepted",
+   "detected": true,
+   "expected": "test_gate_fields",
+   "failedTests": [
+    "InvalidEvidence.test_gate_fields"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "context type unchecked",
+   "detected": true,
+   "expected": "test_gate_fields",
+   "failedTests": [
+    "InvalidEvidence.test_gate_fields"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "repeated ids accepted",
+   "detected": true,
+   "expected": "test_gate_fields",
+   "failedTests": [
+    "InvalidEvidence.test_gate_fields"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "id \"NONE\" accepted",
+   "detected": true,
+   "expected": "test_gate_fields",
+   "failedTests": [
+    "InvalidEvidence.test_gate_fields"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "id \"?\" accepted",
+   "detected": true,
+   "expected": "test_gate_fields",
+   "failedTests": [
+    "InvalidEvidence.test_gate_fields"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "empty ok accepted",
+   "detected": true,
+   "expected": "test_gate_fields",
+   "failedTests": [
+    "InvalidEvidence.test_gate_fields"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "repeated ok accepted",
+   "detected": true,
+   "expected": "test_gate_fields",
+   "failedTests": [
+    "InvalidEvidence.test_gate_fields"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "ok outside the roster accepted",
+   "detected": true,
+   "expected": "test_gate_fields",
+   "failedTests": [
+    "InvalidEvidence.test_gate_fields"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "NONE beside an id accepted",
+   "detected": true,
+   "expected": "test_gate_fields",
+   "failedTests": [
+    "InvalidEvidence.test_gate_fields"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "order compared as a set",
+   "detected": true,
+   "expected": "test_reference_fields",
+   "failedTests": [
+    "InvalidEvidence.test_reference_fields"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "canonical order unchecked",
+   "detected": true,
+   "expected": "test_reference_fields",
+   "failedTests": [
+    "InvalidEvidence.test_reference_fields",
+    "NullContext.test_null_sorts_like_omitted_and_empty"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "score count unchecked",
+   "detected": true,
+   "expected": "test_reference_fields",
+   "failedTests": [
+    "InvalidEvidence.test_reference_fields"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "boolean scores accepted",
+   "detected": true,
+   "expected": "test_reference_fields",
+   "failedTests": [
+    "InvalidEvidence.test_reference_fields"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "pair fields unchecked",
+   "detected": true,
+   "expected": "test_pairs",
+   "failedTests": [
+    "InvalidEvidence.test_pairs"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "pair answers unchecked",
+   "detected": true,
+   "expected": "test_pairs",
+   "failedTests": [
+    "InvalidEvidence.test_pairs"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "pair candidates unchecked",
+   "detected": true,
+   "expected": "test_pairs",
+   "failedTests": [
+    "InvalidEvidence.test_pairs",
+    "NullContext.test_a_pair_must_spell_it_one_way"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "reversal unchecked",
+   "detected": true,
+   "expected": "test_pairs",
+   "failedTests": [
+    "InvalidEvidence.test_pairs"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "equal scores select",
+   "detected": true,
+   "expected": "test_scoring",
+   "failedTests": [
+    "Decisions.test_scoring",
+    "MatchesTheRouter.test_random_rosters"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "last wins ties",
+   "detected": true,
+   "expected": "test_scoring",
+   "failedTests": [
+    "Decisions.test_scoring",
+    "MatchesTheRouter.test_random_rosters"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "wrong and missed swapped",
+   "detected": true,
+   "expected": "test_scoring",
+   "failedTests": [
+    "Decisions.test_scoring",
+    "Release.test_changed_release_files_are_refused_even_when_valid",
+    "Release.test_command_line",
+    "Release.test_released_files_give_the_expected_counts"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "flips uncounted",
+   "detected": true,
+   "expected": "test_scoring",
+   "failedTests": [
+    "Decisions.test_scoring"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "score differences uncounted",
+   "detected": true,
+   "expected": "test_scoring",
+   "failedTests": [
+    "Decisions.test_scoring"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "null sorts as text",
+   "detected": true,
+   "expected": "NullContext",
+   "failedTests": [
+    "MatchesTheRouter.test_random_rosters",
+    "NullContext.test_a_pair_must_spell_it_one_way",
+    "NullContext.test_null_sorts_like_omitted_and_empty"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "pair contexts normalized",
+   "detected": true,
+   "expected": "NullContext",
+   "failedTests": [
+    "NullContext.test_a_pair_must_spell_it_one_way"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "capabilities unsorted",
+   "detected": true,
+   "expected": "MatchesTheRouter",
+   "failedTests": [
+    "MatchesTheRouter.test_random_rosters",
+    "MatchesTheRouter.test_released_rows",
+    "Release.test_changed_release_files_are_refused_even_when_valid",
+    "Release.test_command_line",
+    "Release.test_released_files_give_the_expected_counts",
+    "Release.test_unexpected_counts_fail"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "name left out of the sort",
+   "detected": true,
+   "expected": "MatchesTheRouter",
+   "failedTests": [
+    "MatchesTheRouter.test_random_rosters"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "distinct inputs ignore the task",
+   "detected": true,
+   "expected": "MatchesTheRouter",
+   "failedTests": [
+    "MatchesTheRouter.test_random_rosters"
+   ],
+   "file": "eval/verify_reference.py"
+  },
+  {
+   "defect": "router drift: sort",
+   "detected": true,
+   "expected": "MatchesTheRouter",
+   "failedTests": [
+    "MatchesTheRouter.test_random_rosters"
+   ],
+   "file": "totem_router/encoding.py"
+  },
+  {
+   "defect": "router drift: abstention",
+   "detected": true,
+   "expected": "MatchesTheRouter",
+   "failedTests": [
+    "MatchesTheRouter.test_random_rosters"
+   ],
+   "file": "totem_router/encoding.py"
+  },
+  {
+   "defect": "router drift: null context",
+   "detected": true,
+   "expected": "MatchesTheRouter",
+   "failedTests": [
+    "MatchesTheRouter.test_random_rosters",
+    "MatchesTheRouter.test_released_rows"
+   ],
+   "file": "totem_router/encoding.py"
+  }
+ ],
+ "schema": "rlt-tot-001a-p/sensitivity/1"
+}
