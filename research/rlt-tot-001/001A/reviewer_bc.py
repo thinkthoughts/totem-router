@@ -178,6 +178,16 @@ def main():
     case("C10-altered-release-fixture",gate,altered,0,COUNTS)
     case("C11-altered-release-pin",gate,altered,3,code="INPUT_NOT_PINNED",mode="release")
 
+    # Preserve the exact frozen gate bytes; modify only the two selected reference rows.
+    (out/"C11-altered-release-pin"/"gate.jsonl").write_bytes((src/"eval"/"gate.jsonl").read_bytes())
+    edited = {row["key"]:row for row in altered if row["key"] in ("V000/fwd","V000/rev")}
+    original = (src/"eval"/"reference_scores.jsonl").read_bytes().splitlines(keepends=True)
+    patched = []
+    for line in original:
+        key = json.loads(line)["key"]
+        patched.append((json.dumps(edited[key])+"\n").encode() if key in edited else line)
+    (out/"C11-altered-release-pin"/"reference.jsonl").write_bytes(b"".join(patched))
+
     plan = [{"case":n,"exit":e,"metrics":m,"codePrefix":c,"mode":mode,
              "gateSha256":sha(gp),"referenceSha256":sha(rp)}
             for n,p,gp,rp,e,m,c,mode in cases]
